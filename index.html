@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yu-Gi-Oh! Card Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🔥 Jogo de Cartas Yu-Gi-Oh! 🔥</h1>
+
+  <main>
+    <!-- Área das cartas disponíveis -->
+    <section class="deck">
+      <h2>Escolha sua carta:</h2>
+      <div class="cards">
+        <img src="imagens/dragao.jpg" alt="Dragão Branco de Olhos Azuis" class="card" data-name="Dragão Branco de Olhos Azuis">
+        <img src="imagens/mago.jpeg" alt="Mago Negro" class="card" data-name="Mago Negro">
+        <img src="imagens/exodia.jpg" alt="Exodia" class="card" data-name="Exodia">
+      </div>
+    </section>
+
+    <!-- Área do campo de batalha -->
+    <section class="battlefield">
+      <h2>Carta Selecionada:</h2>
+      <div id="selected-card" class="selected-card">
+        <p>Nenhuma carta selecionada</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
